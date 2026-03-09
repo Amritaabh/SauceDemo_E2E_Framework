@@ -9,6 +9,7 @@ This project implements a Selenium Test Automation Framework designed to automat
 The framework is built using Java, Selenium WebDriver, TestNG, and Maven, following industry best practices such as Page Object Model (POM), reusable base classes, structured logging, and modular test design.
 
 The automation suite validates core e-commerce user journeys including login, product selection, cart validation, checkout flow, and logout.
+
 ---
 
 ## Tech Stack
