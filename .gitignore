@@ -1,0 +1,34 @@
+# Maven build folder
+target/
+
+# Logs
+logs/
+*.log
+
+# TestNG reports
+test-output/
+
+# IDE files
+.project
+.classpath
+.settings/
+
+# Mac OS files
+.DS_Store
+
+# Compiled class files
+*.class
+
+# Temporary files
+*.tmp
+*.bak
+
+# Eclipse metadata
+.metadata/
+
+# Node modules (if ever used)
+node_modules/
+
+# IntelliJ files
+.idea/
+*.iml
