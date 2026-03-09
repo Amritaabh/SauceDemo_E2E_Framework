@@ -1,0 +1,13 @@
+pageclass/CartPage.class
+pageclass/HomePage.class
+testcases/TC004_Checkout.class
+pageclass/CheckoutPage.class
+testcases/TC001_UserLogin.class
+pageclass/InventoryPage.class
+testcases/TC002_ProductSelection.class
+base/BaseClass.class
+utilities/Utilities.class
+testcases/TC005_Logout.class
+base/CustomListeners.class
+base/BasePage.class
+testcases/TC003_CartValidation.class

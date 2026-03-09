@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="36.252" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/target/test-classes:/Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/target/classes:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-java/4.38.0/selenium-java-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-api/4.38.0/selenium-api-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.38.0/selenium-chrome-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.38.0/selenium-chromium-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-json/4.38.0/selenium-json-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.38.0/selenium-manager-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v140/4.38.0/selenium-devtools-v140-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v141/4.38.0/selenium-devtools-v141-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v142/4.38.0/selenium-devtools-v142-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.38.0/selenium-edge-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.38.0/selenium-firefox-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-http/4.38.0/selenium-http-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.38.0/selenium-ie-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.38.0/selenium-remote-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar:/Users/amritaabhyankar/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/amritaabhyankar/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/amritaabhyankar/.m2/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar:/Users/amritaabhyankar/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-api/1.55.0/opentelemetry-api-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-context/1.55.0/opentelemetry-context-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-common/1.55.0/opentelemetry-common-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.55.0/opentelemetry-exporter-logging-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.55.0/opentelemetry-sdk-common-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.55.0/opentelemetry-sdk-extension-autoconfigure-spi-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.55.0/opentelemetry-sdk-extension-autoconfigure-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.55.0/opentelemetry-sdk-trace-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.55.0/opentelemetry-sdk-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.55.0/opentelemetry-sdk-metrics-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.55.0/opentelemetry-sdk-logs-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-os/4.38.0/selenium-os-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/apache/commons/commons-exec/1.5.0/commons-exec-1.5.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.38.0/selenium-safari-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-support/4.38.0/selenium-support-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/testng/testng/7.11.0/testng-7.11.0.jar:/Users/amritaabhyankar/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/amritaabhyankar/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/Users/amritaabhyankar/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/amritaabhyankar/.m2/repository/commons-io/commons-io/2.21.0/commons-io-2.21.0.jar:/Users/amritaabhyankar/.m2/repository/com/aventstack/extentreports/5.1.2/extentreports-5.1.2.jar:/Users/amritaabhyankar/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/amritaabhyankar/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/amritaabhyankar/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/amritaabhyankar/.m2/repository/org/projectlombok/lombok/1.18.26/lombok-1.18.26.jar:/Users/amritaabhyankar/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/amritaabhyankar/.m2/repository/org/apache/logging/log4j/log4j-core/2.24.3/log4j-core-2.24.3.jar:/Users/amritaabhyankar/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/New_York"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CA"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/target/surefire/surefirebooter-20260309155729728_3.jar /Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/target/surefire 2026-03-09T15-57-29_665-jvmRun1 surefire-20260309155729728_1tmp surefire_0-20260309155729728_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/target/test-classes:/Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/target/classes:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-java/4.38.0/selenium-java-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-api/4.38.0/selenium-api-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.38.0/selenium-chrome-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.38.0/selenium-chromium-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-json/4.38.0/selenium-json-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.38.0/selenium-manager-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v140/4.38.0/selenium-devtools-v140-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v141/4.38.0/selenium-devtools-v141-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v142/4.38.0/selenium-devtools-v142-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.38.0/selenium-edge-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.38.0/selenium-firefox-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-http/4.38.0/selenium-http-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.38.0/selenium-ie-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.38.0/selenium-remote-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar:/Users/amritaabhyankar/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/amritaabhyankar/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/amritaabhyankar/.m2/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar:/Users/amritaabhyankar/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-api/1.55.0/opentelemetry-api-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-context/1.55.0/opentelemetry-context-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-common/1.55.0/opentelemetry-common-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.55.0/opentelemetry-exporter-logging-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.55.0/opentelemetry-sdk-common-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.55.0/opentelemetry-sdk-extension-autoconfigure-spi-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.55.0/opentelemetry-sdk-extension-autoconfigure-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.55.0/opentelemetry-sdk-trace-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.55.0/opentelemetry-sdk-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.55.0/opentelemetry-sdk-metrics-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.55.0/opentelemetry-sdk-logs-1.55.0.jar:/Users/amritaabhyankar/.m2/repository/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-os/4.38.0/selenium-os-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/apache/commons/commons-exec/1.5.0/commons-exec-1.5.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.38.0/selenium-safari-driver-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/seleniumhq/selenium/selenium-support/4.38.0/selenium-support-4.38.0.jar:/Users/amritaabhyankar/.m2/repository/org/testng/testng/7.11.0/testng-7.11.0.jar:/Users/amritaabhyankar/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/amritaabhyankar/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/Users/amritaabhyankar/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/amritaabhyankar/.m2/repository/commons-io/commons-io/2.21.0/commons-io-2.21.0.jar:/Users/amritaabhyankar/.m2/repository/com/aventstack/extentreports/5.1.2/extentreports-5.1.2.jar:/Users/amritaabhyankar/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/Users/amritaabhyankar/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/amritaabhyankar/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/Users/amritaabhyankar/.m2/repository/org/projectlombok/lombok/1.18.26/lombok-1.18.26.jar:/Users/amritaabhyankar/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/amritaabhyankar/.m2/repository/org/apache/logging/log4j/log4j-core/2.24.3/log4j-core-2.24.3.jar:/Users/amritaabhyankar/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/amritaabhyankar"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="style.color" value="always"/>
+    <property name="basedir" value="/Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/target/surefire/surefirebooter-20260309155729728_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="17.0.16+12-LTS-247"/>
+    <property name="user.name" value="amritaabhyankar"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.3.1"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="/Users/amritaabhyankar/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/sz/110rjm3d1xq20dpvhsdz5v7h0000gn/T/"/>
+    <property name="java.version" value="17.0.16"/>
+    <property name="user.dir" value="/Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/amritaabhyankar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.16+12-LTS-247"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="verifyUserLogin" classname="testcases.TC001_UserLogin" time="0.357">
+    <system-out><![CDATA[2026-03-09T19:57:30.297020Z main DEBUG Apache Log4j Core 2.24 initializing configuration org.apache.logging.log4j.core.config.properties.PropertiesConfiguration@4229bb3f
+2026-03-09T19:57:30.298081Z main DEBUG PluginManager 'Core' found 131 plugins
+2026-03-09T19:57:30.298209Z main DEBUG PluginManager 'Level' found 0 plugins
+2026-03-09T19:57:30.299595Z main DEBUG PluginManager 'Lookup' found 16 plugins
+2026-03-09T19:57:30.300420Z main DEBUG Building Plugin[name=AppenderRef, class=org.apache.logging.log4j.core.config.AppenderRef].
+2026-03-09T19:57:30.307276Z main DEBUG PluginManager 'TypeConverter' found 26 plugins
+2026-03-09T19:57:30.311829Z main DEBUG createAppenderRef(ref="ConsoleLogger", level="null", Filter=null)
+2026-03-09T19:57:30.311993Z main DEBUG Building Plugin[name=AppenderRef, class=org.apache.logging.log4j.core.config.AppenderRef].
+2026-03-09T19:57:30.312251Z main DEBUG createAppenderRef(ref="FileLogger", level="null", Filter=null)
+2026-03-09T19:57:30.312376Z main DEBUG Building Plugin[name=Root, class=org.apache.logging.log4j.core.config.LoggerConfig$RootLogger].
+2026-03-09T19:57:30.316743Z main DEBUG LoggerConfig$RootLogger$Builder(additivity="null", level="DEBUG", levelAndRefs="null", includeLocation="null", ={ConsoleLogger, FileLogger}, ={}, Configuration(log4j2), Filter=null)
+2026-03-09T19:57:30.317631Z main DEBUG Building Plugin[name=Loggers, class=org.apache.logging.log4j.core.config.LoggersPlugin].
+2026-03-09T19:57:30.317964Z main DEBUG createLoggers(={root})
+2026-03-09T19:57:30.318112Z main DEBUG Building Plugin[name=layout, class=org.apache.logging.log4j.core.layout.PatternLayout].
+2026-03-09T19:57:30.318748Z main DEBUG PatternLayout$Builder(pattern="%d{HH:mm:ss} - %m%n", PatternSelector=null, Configuration(log4j2), Replace=null, charset="null", alwaysWriteExceptions="null", disableAnsi="null", noConsoleNoAnsi="null", header="null", footer="null")
+2026-03-09T19:57:30.318914Z main DEBUG PluginManager 'Converter' found 45 plugins
+2026-03-09T19:57:30.323268Z main DEBUG Building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.ConsoleAppender].
+2026-03-09T19:57:30.327669Z main DEBUG ConsoleAppender$Builder(target="null", follow="null", direct="null", bufferedIo="null", bufferSize="null", immediateFlush="null", ignoreExceptions="null", PatternLayout(%d{HH:mm:ss} - %m%n), name="ConsoleLogger", Configuration(log4j2), Filter=null, ={})
+2026-03-09T19:57:30.328756Z main DEBUG Starting OutputStreamManager SYSTEM_OUT.false.false
+2026-03-09T19:57:30.328943Z main DEBUG Building Plugin[name=layout, class=org.apache.logging.log4j.core.layout.PatternLayout].
+2026-03-09T19:57:30.329316Z main DEBUG PatternLayout$Builder(pattern="%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1} - %m%n", PatternSelector=null, Configuration(log4j2), Replace=null, charset="null", alwaysWriteExceptions="null", disableAnsi="null", noConsoleNoAnsi="null", header="null", footer="null")
+2026-03-09T19:57:30.329948Z main DEBUG Building Plugin[name=OnStartupTriggeringPolicy, class=org.apache.logging.log4j.core.appender.rolling.OnStartupTriggeringPolicy].
+2026-03-09T19:57:30.331158Z main DEBUG createPolicy(minSize="1")
+2026-03-09T19:57:30.332336Z main DEBUG Building Plugin[name=Policies, class=org.apache.logging.log4j.core.appender.rolling.CompositeTriggeringPolicy].
+2026-03-09T19:57:30.332584Z main DEBUG createPolicy(={OnStartupTriggeringPolicy})
+2026-03-09T19:57:30.332692Z main DEBUG Building Plugin[name=appender, class=org.apache.logging.log4j.core.appender.RollingFileAppender].
+2026-03-09T19:57:30.334061Z main DEBUG RollingFileAppender$Builder(fileName="logs/automation.log", filePattern="logs/automation-%d{yyyy-MM-dd-HH-mm-ss}.log", append="null", locking="null", Policies(CompositeTriggeringPolicy(policies=[OnStartupTriggeringPolicy])), Strategy=null, advertise="null", advertiseUri="null", createOnDemand="null", filePermissions="null", fileOwner="null", fileGroup="null", bufferedIo="null", bufferSize="null", immediateFlush="null", ignoreExceptions="null", PatternLayout(%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1} - %m%n), name="FileLogger", Configuration(log4j2), Filter=null, ={})
+2026-03-09T19:57:30.337796Z main DEBUG Returning file creation time for /Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/logs/automation.log
+2026-03-09T19:57:30.337938Z main DEBUG Starting RollingFileManager logs/automation.log
+2026-03-09T19:57:30.338906Z main DEBUG PluginManager 'FileConverter' found 2 plugins
+2026-03-09T19:57:30.342696Z main DEBUG Setting prev file time to 2026-03-04T15:03:48.000-0500
+2026-03-09T19:57:30.342869Z main DEBUG Initializing triggering policy CompositeTriggeringPolicy(policies=[OnStartupTriggeringPolicy])
+2026-03-09T19:57:30.342974Z main DEBUG Initializing triggering policy OnStartupTriggeringPolicy
+2026-03-09T19:57:30.343064Z main DEBUG Initiating rollover at startup
+2026-03-09T19:57:30.343424Z main DEBUG Formatting file name. useCurrentTime=false. currentFileTime=0, prevFileTime=1772654628000
+2026-03-09T19:57:30.344235Z main DEBUG Eligible files: {}
+2026-03-09T19:57:30.344363Z main DEBUG Formatting file name. useCurrentTime=false. currentFileTime=0, prevFileTime=1772654628000
+2026-03-09T19:57:30.345075Z main DEBUG OutputStream closed
+2026-03-09T19:57:30.345231Z main DEBUG RollingFileManager executing synchronous FileRenameAction[logs/automation.log to logs/automation-2026-03-04-15-03-48.log, renameEmptyFiles=false]
+2026-03-09T19:57:30.346800Z main DEBUG Now writing to logs/automation.log at 2026-03-09T15:57:30.346-0400
+2026-03-09T19:57:30.347128Z main DEBUG Building Plugin[name=Appenders, class=org.apache.logging.log4j.core.config.AppendersPlugin].
+2026-03-09T19:57:30.347401Z main DEBUG createAppenders(={ConsoleLogger, FileLogger})
+2026-03-09T19:57:30.347572Z main DEBUG Configuration org.apache.logging.log4j.core.config.properties.PropertiesConfiguration@4229bb3f initialized
+2026-03-09T19:57:30.347674Z main INFO Starting configuration org.apache.logging.log4j.core.config.properties.PropertiesConfiguration@4229bb3f...
+2026-03-09T19:57:30.347778Z main INFO Start watching for changes to /Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/target/test-classes/log4j2.properties every 0 seconds
+2026-03-09T19:57:30.347889Z main INFO Configuration org.apache.logging.log4j.core.config.properties.PropertiesConfiguration@4229bb3f started.
+2026-03-09T19:57:30.349575Z main INFO Stopping configuration org.apache.logging.log4j.core.config.DefaultConfiguration@b3ca52e...
+2026-03-09T19:57:30.349767Z main DEBUG Shutting down OutputStreamManager SYSTEM_OUT.false.false-1
+2026-03-09T19:57:30.349864Z main DEBUG OutputStream closed
+2026-03-09T19:57:30.349955Z main DEBUG Shut down OutputStreamManager SYSTEM_OUT.false.false-1, all resources released: true
+2026-03-09T19:57:30.350049Z main DEBUG Appender DefaultConsole-1 stopped with status true
+2026-03-09T19:57:30.350153Z main INFO Configuration org.apache.logging.log4j.core.config.DefaultConfiguration@b3ca52e stopped.
+2026-03-09T19:57:30.351327Z main DEBUG org.apache.logging.log4j.core.util.SystemClock supports precise timestamps.
+2026-03-09T19:57:30.351563Z main DEBUG Reconfiguration complete for context[name=22d8cfe0] at URI /Users/amritaabhyankar/eclipse-workspace/SauceDemoE2EFramework/target/test-classes/log4j2.properties (org.apache.logging.log4j.core.LoggerContext@433defed) with optional ClassLoader: null
+2026-03-09T19:57:30.351671Z main DEBUG Shutdown hook enabled. Registering a new one.
+2026-03-09T19:57:30.352170Z main DEBUG LoggerContext[name=22d8cfe0, org.apache.logging.log4j.core.LoggerContext@433defed] started OK.
+15:57:30 - Loading the config property file
+15:57:41 - Firefox browser launched
+15:57:43 - TC001: Login flow validated
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyProductSelection" classname="testcases.TC002_ProductSelection" time="0.39">
+    <system-out><![CDATA[15:57:44 - Browser closed
+15:57:44 - Loading the config property file
+15:57:47 - Firefox browser launched
+15:57:49 - User logged in
+15:57:49 - TC002: Products added to the cart
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCartItems" classname="testcases.TC003_CartValidation" time="0.55">
+    <system-out><![CDATA[15:57:49 - Browser closed
+15:57:49 - Loading the config property file
+15:57:53 - Firefox browser launched
+15:57:55 - User logged in
+15:57:55 - Products added to the cart
+15:57:55 - Your Cart
+15:57:55 - Backpack added to the cart
+15:57:55 - Red TShirt added to the cart
+15:57:55 - Current url is: https://www.saucedemo.com/checkout-step-one.html
+15:57:55 - TC003: Add to Cart flow validated
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCheckout" classname="testcases.TC004_Checkout" time="0.686">
+    <system-out><![CDATA[15:57:56 - Browser closed
+15:57:56 - Loading the config property file
+15:57:58 - Firefox browser launched
+15:58:00 - User logged in
+15:58:00 - Products added to the cart
+15:58:00 - Checkout information added
+15:58:00 - TC004: Checkout flow validated
+]]></system-out>
+  </testcase>
+  <testcase name="verifyLogout" classname="testcases.TC005_Logout" time="0.648">
+    <system-out><![CDATA[15:58:01 - Browser closed
+15:58:01 - Loading the config property file
+15:58:03 - Firefox browser launched
+15:58:05 - User logged in
+15:58:05 - Products added to the cart
+15:58:05 - Clicked on Hamburger Menu
+15:58:05 - TC005: User logged out successfully
+]]></system-out>
+  </testcase>
+</testsuite>

@@ -1,0 +1,33 @@
+2026-03-04 15:03:48 DEBUG BaseClass - Loading the config property file
+2026-03-04 15:03:53 DEBUG BaseClass - Firefox browser launched
+2026-03-04 15:03:55 DEBUG BaseClass - TC001: Login flow validated
+2026-03-04 15:03:56 DEBUG BaseClass - Browser closed
+2026-03-04 15:03:56 DEBUG BaseClass - Loading the config property file
+2026-03-04 15:04:00 DEBUG BaseClass - Firefox browser launched
+2026-03-04 15:04:02 DEBUG BaseClass - User logged in
+2026-03-04 15:04:02 DEBUG BaseClass - TC002: Products added to the cart
+2026-03-04 15:04:03 DEBUG BaseClass - Browser closed
+2026-03-04 15:04:03 DEBUG BaseClass - Loading the config property file
+2026-03-04 15:04:08 DEBUG BaseClass - Firefox browser launched
+2026-03-04 15:04:10 DEBUG BaseClass - User logged in
+2026-03-04 15:04:10 DEBUG BaseClass - Products added to the cart
+2026-03-04 15:04:10 DEBUG BaseClass - Your Cart
+2026-03-04 15:04:10 DEBUG BaseClass - Backpack added to the cart
+2026-03-04 15:04:10 DEBUG BaseClass - Red TShirt added to the cart
+2026-03-04 15:04:10 DEBUG BaseClass - Current url is: https://www.saucedemo.com/checkout-step-one.html
+2026-03-04 15:04:10 DEBUG BaseClass - TC003: Add to Cart flow validated
+2026-03-04 15:04:11 DEBUG BaseClass - Browser closed
+2026-03-04 15:04:11 DEBUG BaseClass - Loading the config property file
+2026-03-04 15:04:17 DEBUG BaseClass - Firefox browser launched
+2026-03-04 15:04:19 DEBUG BaseClass - User logged in
+2026-03-04 15:04:19 DEBUG BaseClass - Products added to the cart
+2026-03-04 15:04:19 DEBUG BaseClass - Checkout information added
+2026-03-04 15:04:19 DEBUG BaseClass - TC004: Checkout flow validated
+2026-03-04 15:04:20 DEBUG BaseClass - Browser closed
+2026-03-04 15:04:20 DEBUG BaseClass - Loading the config property file
+2026-03-04 15:04:24 DEBUG BaseClass - Firefox browser launched
+2026-03-04 15:04:26 DEBUG BaseClass - User logged in
+2026-03-04 15:04:26 DEBUG BaseClass - Products added to the cart
+2026-03-04 15:04:26 DEBUG BaseClass - Clicked on Hamburger Menu
+2026-03-04 15:04:26 DEBUG BaseClass - TC005: User logged out successfully
+2026-03-04 15:04:27 DEBUG BaseClass - Browser closed
